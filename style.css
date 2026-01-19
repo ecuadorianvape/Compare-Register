@@ -1,0 +1,186 @@
+/* GENERAL RESET & LAYOUT */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* HEADER, NAV, FOOTER (Required by assignment) */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #a29bfe;
+}
+
+footer {
+    background-color: #333;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
+
+main {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- TABLE STYLES (Matching the Purple 'Class name' image) --- */
+.table-container {
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden; /* Rounds the corners */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #6c7ae0; /* The purple color from reference */
+}
+
+th {
+    color: white;
+    font-weight: bold;
+    text-align: left;
+    padding: 18px;
+    font-size: 16px;
+}
+
+td {
+    padding: 15px;
+    color: #666;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+/* Zebra Striping */
+tbody tr:nth-child(even) {
+    background-color: #f8f6ff;
+}
+
+tbody tr:hover {
+    background-color: #ececff;
+}
+
+.table-notes {
+    margin-top: 15px;
+    font-size: 0.85em;
+    color: #666;
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+/* --- FORM STYLES (Matching the 'My account' image) --- */
+h2 {
+    color: #444;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.auth-container {
+    display: flex;
+    gap: 50px;
+    background: white;
+    padding: 40px;
+    border: 1px solid #eee;
+}
+
+/* Split layout: Login takes 1 part, Register takes 1 part */
+.login-section { flex: 1; }
+.register-section { flex: 1; }
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Red asterisk for required fields */
+label .required {
+    color: red;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fdfdfd;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* The Green Button Style */
+.btn {
+    background-color: #8bc34a; /* Green from reference */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px; /* Rounded pill shape */
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #7cb342;
+}
+
+/* Heading styles for sections */
+.section-title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.sub-title {
+    font-size: 18px;
+    color: #555;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
